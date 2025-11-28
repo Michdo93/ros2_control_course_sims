@@ -29,6 +29,7 @@ install(
     worlds
     urdf
 	config
+	scripts
   DESTINATION
     share/${PROJECT_NAME}/
 )
